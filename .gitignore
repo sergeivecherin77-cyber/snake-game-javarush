@@ -27,3 +27,8 @@ replay_pid*
 target/
 build/
 *.iml
+out/
+.gradle/
+*.class
+.DS_Store
+.javarush/
